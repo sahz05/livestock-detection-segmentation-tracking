@@ -1,0 +1,45 @@
+# Datasets and model weights - never commit
+*.pt
+*.pth
+*.h5
+*.keras
+*.hdf5
+*.pkl
+*.joblib
+*.onnx
+*.tflite
+*.weights
+*.ckpt
+*.npz
+data/
+dataset/
+datasets/
+runs/
+checkpoints/
+weights/
+*.zip
+*.tar.gz
+
+# Large data
+*.csv
+*.parquet
+!results/*.csv
+
+# Secrets
+kaggle.json
+.env
+*.key
+*.pem
+credentials*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
